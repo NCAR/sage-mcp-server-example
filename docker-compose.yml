@@ -1,0 +1,19 @@
+services:
+  mcp-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: "sage-mcp-server-example:latest"
+    pull_policy: never
+    container_name: sage-mcp-server-example
+    ports:
+      - mode: host
+        protocol: tcp
+        published: 8080
+        target: 8080
+    networks:
+      - siparcs
+
+networks:
+  siparcs:
+    external: true
