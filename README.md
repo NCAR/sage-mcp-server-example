@@ -6,6 +6,16 @@ Inspired by this example:
 
 [Connect Your AI to Everything: Spring AI's MCP Boot Starters](https://spring.io/blog/2025/09/16/spring-ai-mcp-intro-blog)
 
+## Model Context Protocol
+
+[Lifecycle](https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle), official documentation.
+
+[Tools](https://modelcontextprotocol.io/specification/2025-06-18/server/tools), official documentation.
+
+## Spring
+
+[Streamable-HTTP MCP Servers](https://docs.spring.io/spring-ai/reference/api/mcp/mcp-streamable-http-server-boot-starter-docs.html), Spring AI documentation.
+
 ## Docker Image
 
 ```
